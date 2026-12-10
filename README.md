@@ -1,110 +1,112 @@
-# 취준생을 위한 성격 유형 테스트 및 정보 공유 커뮤니티
+# Personality Assessment & Peer Community Platform for Job Seekers (VerDeTerr)
 
-- 사용언어: Ajax, Bootstrap, JQuery, Java, MySQL, Python, Spring Boot, Thymeleaf
-- 업무포지션: 머신러닝모델 구축
-- 투입기간: 2022/07/14 → 2022/08/26
+> 🇰🇷 The original Korean version is preserved on the [`korean`](https://github.com/jmj3047/verdeterr_java_prj/tree/korean) branch.
 
-## 👩‍🏫PROJECT 소개
+- **Stack:** Ajax, Bootstrap, jQuery, Java, MySQL, Python, Spring Boot, Thymeleaf
+- **Role:** Machine Learning Model Engineering, Database Design & Front-End Templates
+- **Period:** 2022/07/14 → 2022/08/26
 
-취준생을 위한 성격 유형 테스트 및 정보 공유 커뮤니티
+## 👩‍🏫 Project Overview
 
-🗓️ **작업기간** : 2022.07~2022.08
+Personality Type Assessment & Information-Sharing Community for Job Seekers (**VerDeTerr**)
 
-👨‍💻 **투입인원** : 5명
+🗓️ **Duration:** 2022.07 – 2022.08
 
-📒 **주요업무** 
+👨‍💻 **Team Size:** 5 members
 
-- 데이터 베이스 구성
-- 성격유형 테스트 기능 구현
-- ML 데이터 수집/전처리 업무
-- 성격유형 테스트 페이지 디자인
-- 서비스 기획 및 flow chart 구상
+📒 **Key Responsibilities**
 
-🌱 **스킬 및 사용툴**
+- Database schema design and setup (MySQL)
+- Implementation of the 16-question personality assessment workflow
+- Machine learning dataset collection, preprocessing, and SVM model training
+- Personality assessment page UI design
+- Service planning and user flowchart design
 
-`Python` `Java` `MySQL` `RestAPI` `Spring Boot` `Jython` `Thymeleaf` `Ajax` `Bootstrap` `Jquery` `STS4` `Dbeaver` `Sourcetree` `Git`
+🌱 **Skills & Tools**
 
-## 🖌️Details
+`Python` `Java` `MySQL` `REST API` `Spring Boot` `Jython` `Thymeleaf` `Ajax` `Bootstrap` `jQuery` `STS4` `DBeaver` `Sourcetree` `Git`
 
+## 🖌️ Details
 
-![슬라이드1.png](verdeterr/1.png)
+![Slide 1](verdeterr/1.png)
 
-![슬라이드2.png](verdeterr/2.png)
+![Slide 2](verdeterr/2.png)
 
-![슬라이드3.png](verdeterr/3.png)
+![Slide 3](verdeterr/3.png)
 
-![슬라이드4.png](verdeterr/4.png)
+![Slide 4](verdeterr/4.png)
 
-![슬라이드5.png](verdeterr/5.png)
+![Slide 5](verdeterr/5.png)
 
-![슬라이드6.png](verdeterr/6.png)
+![Slide 6](verdeterr/6.png)
 
-![슬라이드7.png](verdeterr/7.png)
+![Slide 7](verdeterr/7.png)
 
-![슬라이드8.png](verdeterr/8.png)
+![Slide 8](verdeterr/8.png)
 
-![슬라이드9.png](verdeterr/9.png)
+![Slide 9](verdeterr/9.png)
 
-![슬라이드10.png](verdeterr/10.png)
+![Slide 10](verdeterr/10.png)
 
-![슬라이드11.png](verdeterr/11.png)
+![Slide 11](verdeterr/11.png)
 
-![슬라이드12.png](verdeterr/12.png)
+![Slide 12](verdeterr/12.png)
 
-![슬라이드13.png](verdeterr/13.png)
+![Slide 13](verdeterr/13.png)
 
-![슬라이드14.png](verdeterr/14.png)
+![Slide 14](verdeterr/14.png)
 
-![슬라이드15.png](verdeterr/15.png)
+![Slide 15](verdeterr/15.png)
 
-![슬라이드16.png](verdeterr/16.png)
+![Slide 16](verdeterr/16.png)
 
-![슬라이드17.png](verdeterr/17.png)
+![Slide 17](verdeterr/17.png)
 
-![슬라이드18.png](verdeterr/18.png)
+![Slide 18](verdeterr/18.png)
 
-![슬라이드19.png](verdeterr/19.png)
+![Slide 19](verdeterr/19.png)
 
-![슬라이드20.png](verdeterr/20.png)
+![Slide 20](verdeterr/20.png)
 
-![슬라이드21.png](verdeterr/21.png)
+![Slide 21](verdeterr/21.png)
 
-![슬라이드22.png](verdeterr/22.png)
+![Slide 22](verdeterr/22.png)
 
-![슬라이드23.png](verdeterr/23.png)
+![Slide 23](verdeterr/23.png)
 
-![슬라이드24.png](verdeterr/24.png)
+![Slide 24](verdeterr/24.png)
 
-![슬라이드25.png](verdeterr/25.png)
+![Slide 25](verdeterr/25.png)
 
-![슬라이드26.png](verdeterr/26.png)
+![Slide 26](verdeterr/26.png)
 
-![슬라이드27.png](verdeterr/27.png)
+![Slide 27](verdeterr/27.png)
 
-![슬라이드28.png](verdeterr/28.png)
+![Slide 28](verdeterr/28.png)
 
-# verdeterr_java_prj
-- [team notion link](https://www.notion.so/792f10ceb8e34ad798ada7e757f10bb8) << notion id needed!
-- [team github link](https://github.com/gonekng/VerDeTerr.git)
-- [시연 영상](https://www.youtube.com/watch?v=yGaFgthraUQ)
+## Links & Resources
 
-# lecture_reference
-- [spring](https://kimvampa.tistory.com/183?category=843151)
-- [spring boot](https://congsong.tistory.com/16?category=749196)
-- [scikit-learn](https://runebook.dev/ko/docs/scikit_learn/modules/model_evaluation)
+- [Team Notion Workspace](https://www.notion.so/792f10ceb8e34ad798ada7e757f10bb8) (Notion account required)
+- [Team Application Repository (GitHub)](https://github.com/jmj3047/Verdeterr)
+- [Demo & Presentation Video (YouTube)](https://www.youtube.com/watch?v=yGaFgthraUQ)
+
+## Technical References
+
+- [Spring](https://kimvampa.tistory.com/183?category=843151)
+- [Spring Boot](https://congsong.tistory.com/16?category=749196)
+- [Scikit-learn Model Evaluation](https://runebook.dev/ko/docs/scikit_learn/modules/model_evaluation)
 - [sklearn2pmml](https://github.com/jpmml/sklearn2pmml)
-- [java-batch](https://m.blog.naver.com/nuberus/221538905885)
-- [jython](https://binshuuuu.tistory.com/289)
-- [spring-flask](https://yanoo.tistory.com/m/14)
-- [scikit-learn model into Java](https://medium.com/analytics-vidhya/using-scikit-learn-model-into-java-app-96d776b84c44)
+- [Java Batch](https://m.blog.naver.com/nuberus/221538905885)
+- [Jython Integration](https://binshuuuu.tistory.com/289)
+- [Spring + Flask](https://yanoo.tistory.com/m/14)
+- [Using a Scikit-learn Model in a Java App](https://medium.com/analytics-vidhya/using-scikit-learn-model-into-java-app-96d776b84c44)
 
-#### sts 자동완성 key
-- ctrl space: 자동완성
-- ctrl shift r: 파일명으로 빨리 찾기 
-- ctrl d: 한줄 삭제
-- ctrl alt 키보드 아래: 해당줄 복붙
-- f3: 정의부로 이동
-- alt shift s: source
-- ctrl shift o: 자동 import
-- lt + Shift + S: sts getter, setter 만들기
+### STS4 Keyboard Shortcuts
 
+- `Ctrl + Space`: Autocomplete
+- `Ctrl + Shift + R`: Quick open file by name
+- `Ctrl + D`: Delete current line
+- `Ctrl + Alt + Down`: Duplicate current line
+- `F3`: Go to definition
+- `Alt + Shift + S`: Open Source menu (generate getters/setters)
+- `Ctrl + Shift + O`: Organize imports automatically
